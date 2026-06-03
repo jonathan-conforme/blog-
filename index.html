@@ -38,7 +38,6 @@
     <nav class="bg-blue-800 text-white fixed w-full z-50 shadow-lg">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <h1 class="font-bold text-xl flex items-center gap-2">
-                <!-- Icono SVG simple -->
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
@@ -47,18 +46,16 @@
 
             <div class="hidden md:flex space-x-6 font-medium">
                 <a href="#inicio" class="hover:text-yellow-300 transition">Inicio</a>
-                <a href="#estadisticas" class="hover:text-yellow-300 transition">Cifras</a>
-                <a href="#impacto" class="hover:text-yellow-300 transition">Impacto</a>
-                <a href="#datos" class="hover:text-yellow-300 transition">Datos</a>
-                <a href="#faq" class="hover:text-yellow-300 transition">FAQ</a>
+                <a href="#entrada" class="hover:text-yellow-300 transition">Entrada</a>
+                <a href="#desarrollo" class="hover:text-yellow-300 transition">Desarrollo</a>
+                <a href="#cierre" class="hover:text-yellow-300 transition">Cierre</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero con Imagen de Fondo -->
+    <!-- Hero (Inicio) -->
     <section id="inicio" class="h-screen bg-cover bg-center relative flex items-center justify-center text-white" 
              style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1920&auto=format&fit=crop');">
-        <!-- Overlay oscuro para mejorar la lectura -->
         <div class="absolute inset-0 bg-blue-900 bg-opacity-75"></div>
         
         <div class="relative z-10 text-center px-6">
@@ -71,56 +68,75 @@
                 estudiamos, trabajamos y nos conectamos globalmente.
             </p>
 
-            <a href="#estadisticas"
+            <a href="#entrada"
                class="mt-10 inline-block bg-yellow-400 text-blue-900 px-8 py-4 rounded-full font-bold shadow-lg hover:bg-yellow-300 hover:-translate-y-1 transition transform duration-300">
-               Explorar estadísticas
+               Comenzar lectura
             </a>
         </div>
     </section>
 
-    <!-- Estadísticas -->
-    <section id="estadisticas" class="py-24 container mx-auto px-6">
-        <h2 class="text-4xl font-bold text-center mb-16 text-blue-800 hidden-section">
-            El mundo digital en números
-        </h2>
-
-        <div class="grid md:grid-cols-3 gap-8">
-            <div class="bg-white border-t-4 border-blue-500 rounded-xl shadow-xl p-8 text-center hidden-section">
-                <div class="text-blue-500 mb-4 flex justify-center">
-                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
-                </div>
-                <h3 class="text-xl font-semibold mb-3">Usuarios de Internet</h3>
-                <p class="text-6xl font-bold text-blue-600 mb-2"><span class="counter" data-target="5300">0</span></p>
-                <span class="text-gray-500 font-medium uppercase tracking-wide">Millones</span>
-            </div>
-
-            <div class="bg-white border-t-4 border-green-500 rounded-xl shadow-xl p-8 text-center hidden-section">
-                <div class="text-green-500 mb-4 flex justify-center">
-                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                </div>
-                <h3 class="text-xl font-semibold mb-3">Uso diario del móvil</h3>
-                <p class="text-6xl font-bold text-green-600 mb-2"><span class="counter" data-target="7">0</span></p>
-                <span class="text-gray-500 font-medium uppercase tracking-wide">Horas promedio</span>
-            </div>
-
-            <div class="bg-white border-t-4 border-purple-500 rounded-xl shadow-xl p-8 text-center hidden-section">
-                <div class="text-purple-500 mb-4 flex justify-center">
-                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"></path></svg>
-                </div>
-                <h3 class="text-xl font-semibold mb-3">Redes Sociales</h3>
-                <p class="text-6xl font-bold text-purple-600 mb-2"><span class="counter" data-target="63">0</span>%</p>
-                <span class="text-gray-500 font-medium uppercase tracking-wide">De la población global</span>
-            </div>
+    <!-- ENTRADA -->
+    <section id="entrada" class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center max-w-4xl hidden-section">
+            <span class="text-blue-600 font-bold tracking-wider uppercase text-sm">Fase 1</span>
+            <h2 class="text-4xl font-bold text-gray-900 mt-2 mb-8">
+                Entrada: Un mundo hiperconectado
+            </h2>
+            <p class="text-xl text-gray-600 leading-relaxed">
+                Vivimos en una era donde la línea entre el mundo físico y el digital se ha desdibujado por completo. 
+                Esta transición acelerada ha redefinido nuestras relaciones interpersonales, la estructura de la educación y 
+                la dinámica del campo laboral. A continuación, exploraremos cómo la tecnología ha dejado de ser solo una herramienta, 
+                para convertirse en el nuevo ecosistema donde desarrollamos nuestra convivencia diaria.
+            </p>
         </div>
     </section>
 
-    <!-- Impacto -->
-    <section id="impacto" class="bg-white py-24">
-        <div class="container mx-auto px-6">
-            <h2 class="text-4xl font-bold text-center mb-16 text-blue-800 hidden-section">
-                Impacto en la convivencia
+    <!-- DESARROLLO (Agrupa Estadísticas, Impacto, Áreas y FAQ) -->
+    <section id="desarrollo" class="pt-24 pb-12 bg-gray-50 border-t border-gray-200">
+        <div class="container mx-auto px-6 text-center hidden-section mb-12">
+            <span class="text-blue-600 font-bold tracking-wider uppercase text-sm">Fase 2</span>
+            <h2 class="text-5xl font-extrabold text-gray-900 mt-2">
+                Desarrollo: La Realidad en Cifras
             </h2>
+            <p class="text-lg text-gray-500 mt-4 max-w-2xl mx-auto">
+                Un análisis profundo a través de estadísticas globales, impactos sociales y la transformación en áreas clave.
+            </p>
+        </div>
 
+        <!-- Estadísticas -->
+        <div class="container mx-auto px-6 mb-24">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white border-t-4 border-blue-500 rounded-xl shadow-xl p-8 text-center hidden-section">
+                    <div class="text-blue-500 mb-4 flex justify-center">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Usuarios de Internet</h3>
+                    <p class="text-6xl font-bold text-blue-600 mb-2"><span class="counter" data-target="5300">0</span></p>
+                    <span class="text-gray-500 font-medium uppercase tracking-wide">Millones</span>
+                </div>
+
+                <div class="bg-white border-t-4 border-green-500 rounded-xl shadow-xl p-8 text-center hidden-section">
+                    <div class="text-green-500 mb-4 flex justify-center">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Uso diario del móvil</h3>
+                    <p class="text-6xl font-bold text-green-600 mb-2"><span class="counter" data-target="7">0</span></p>
+                    <span class="text-gray-500 font-medium uppercase tracking-wide">Horas promedio</span>
+                </div>
+
+                <div class="bg-white border-t-4 border-purple-500 rounded-xl shadow-xl p-8 text-center hidden-section">
+                    <div class="text-purple-500 mb-4 flex justify-center">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Redes Sociales</h3>
+                    <p class="text-6xl font-bold text-purple-600 mb-2"><span class="counter" data-target="63">0</span>%</p>
+                    <span class="text-gray-500 font-medium uppercase tracking-wide">De la población global</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Impacto -->
+        <div class="container mx-auto px-6 mb-24">
             <div class="grid md:grid-cols-2 gap-10">
                 <div class="bg-blue-50 border border-blue-100 p-10 rounded-2xl shadow-lg hidden-section">
                     <h3 class="text-3xl font-bold mb-6 text-blue-700 flex items-center gap-3">
@@ -128,9 +144,9 @@
                     </h3>
                     <ul class="space-y-4 text-lg text-gray-700">
                         <li class="flex items-start gap-3"><span class="text-green-500 font-bold">✓</span> Comunicación instantánea con cualquier parte del mundo.</li>
-                        <li class="flex items-start gap-3"><span class="text-green-500 font-bold">✓</span> Democratización de la educación a través de plataformas en línea.</li>
-                        <li class="flex items-start gap-3"><span class="text-green-500 font-bold">✓</span> Flexibilidad gracias al trabajo remoto (teletrabajo).</li>
-                        <li class="flex items-start gap-3"><span class="text-green-500 font-bold">✓</span> Acceso global e inmediato a bibliotecas de información.</li>
+                        <li class="flex items-start gap-3"><span class="text-green-500 font-bold">✓</span> Democratización de la educación a través de plataformas.</li>
+                        <li class="flex items-start gap-3"><span class="text-green-500 font-bold">✓</span> Flexibilidad gracias al trabajo remoto.</li>
+                        <li class="flex items-start gap-3"><span class="text-green-500 font-bold">✓</span> Acceso global e inmediato a la información.</li>
                     </ul>
                 </div>
 
@@ -139,105 +155,98 @@
                         <span>⚠️</span> Desafíos
                     </h3>
                     <ul class="space-y-4 text-lg text-gray-700">
-                        <li class="flex items-start gap-3"><span class="text-red-500 font-bold">✗</span> Dependencia digital y ansiedad por desconexión (FOMO).</li>
+                        <li class="flex items-start gap-3"><span class="text-red-500 font-bold">✗</span> Dependencia digital y ansiedad por desconexión.</li>
                         <li class="flex items-start gap-3"><span class="text-red-500 font-bold">✗</span> Aumento de casos de ciberacoso y problemas de privacidad.</li>
-                        <li class="flex items-start gap-3"><span class="text-red-500 font-bold">✗</span> Propagación rápida de desinformación (Fake News).</li>
-                        <li class="flex items-start gap-3"><span class="text-red-500 font-bold">✗</span> Aislamiento social y menor interacción presencial de calidad.</li>
+                        <li class="flex items-start gap-3"><span class="text-red-500 font-bold">✗</span> Propagación rápida de desinformación.</li>
+                        <li class="flex items-start gap-3"><span class="text-red-500 font-bold">✗</span> Aislamiento social y menor interacción presencial.</li>
                     </ul>
                 </div>
             </div>
         </div>
-    </section>
 
-    <!-- Tarjetas con Imágenes -->
-    <section id="datos" class="py-24 bg-gray-100">
-        <div class="container mx-auto px-6">
-            <h2 class="text-4xl font-bold text-center mb-16 text-blue-800 hidden-section">
+        <!-- Tarjetas de Áreas -->
+        <div class="container mx-auto px-6 mb-24">
+            <h3 class="text-3xl font-bold text-center mb-10 text-gray-800 hidden-section">
                 Áreas de Transformación
-            </h2>
-
+            </h3>
             <div class="grid md:grid-cols-3 gap-8">
-                <!-- Tarjeta 1 -->
                 <div class="bg-white rounded-2xl shadow-lg hover:-translate-y-2 transition transform duration-300 hidden-section overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop" alt="Educación" class="w-full h-48 object-cover">
                     <div class="p-8">
                         <h3 class="font-bold text-2xl mb-3 text-gray-800">Educación</h3>
                         <p class="text-gray-600 leading-relaxed">
-                            Más estudiantes utilizan plataformas digitales para complementar su aprendizaje, creando aulas virtuales interactivas y globales.
+                            Más estudiantes utilizan plataformas digitales para complementar su aprendizaje, creando aulas virtuales interactivas.
                         </p>
                     </div>
                 </div>
 
-                <!-- Tarjeta 2 -->
                 <div class="bg-white rounded-2xl shadow-lg hover:-translate-y-2 transition transform duration-300 hidden-section overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=800&auto=format&fit=crop" alt="Familia" class="w-full h-48 object-cover">
                     <div class="p-8">
                         <h3 class="font-bold text-2xl mb-3 text-gray-800">Familia</h3>
                         <p class="text-gray-600 leading-relaxed">
-                            Las videollamadas y aplicaciones de mensajería facilitan mantener vínculos emocionales fuertes con familiares lejanos.
+                            Las videollamadas y aplicaciones facilitan mantener vínculos emocionales fuertes con familiares lejanos.
                         </p>
                     </div>
                 </div>
 
-                <!-- Tarjeta 3 -->
                 <div class="bg-white rounded-2xl shadow-lg hover:-translate-y-2 transition transform duration-300 hidden-section overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop" alt="Trabajo" class="w-full h-48 object-cover">
                     <div class="p-8">
                         <h3 class="font-bold text-2xl mb-3 text-gray-800">Trabajo</h3>
                         <p class="text-gray-600 leading-relaxed">
-                            La digitalización empresarial permite nuevas y ágiles formas de colaboración, automatización y productividad sin fronteras.
+                            La digitalización permite nuevas y ágiles formas de colaboración, automatización y productividad sin fronteras.
                         </p>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
-
-    <!-- FAQ (Preguntas Frecuentes) -->
-    <section id="faq" class="bg-white py-24">
+        
+        <!-- FAQ dentro del desarrollo -->
         <div class="container mx-auto px-6 max-w-4xl">
-            <h2 class="text-4xl font-bold text-center mb-12 text-blue-800 hidden-section">
-                Preguntas Frecuentes
-            </h2>
-
+            <h3 class="text-3xl font-bold text-center mb-10 text-gray-800 hidden-section">
+                Dudas Comunes
+            </h3>
             <div class="space-y-4 hidden-section">
-                <details class="group bg-gray-50 rounded-lg p-6 cursor-pointer shadow-sm border border-gray-100">
+                <details class="group bg-white rounded-lg p-6 cursor-pointer shadow-sm border border-gray-200">
                     <summary class="flex justify-between items-center font-bold text-lg text-gray-800">
                         ¿Cómo afecta la tecnología a los adolescentes?
                         <span class="transition group-open:rotate-180">
-                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
                         </span>
                     </summary>
                     <p class="text-gray-600 mt-4 leading-relaxed">
-                        Puede mejorar su acceso al aprendizaje y la socialización, pero un uso desmedido está vinculado a problemas de autoestima, alteraciones del sueño y ansiedad. El equilibrio es fundamental.
+                        Mejora su acceso al aprendizaje, pero un uso desmedido está vinculado a problemas de autoestima y ansiedad. El equilibrio es fundamental.
                     </p>
                 </details>
 
-                <details class="group bg-gray-50 rounded-lg p-6 cursor-pointer shadow-sm border border-gray-100">
+                <details class="group bg-white rounded-lg p-6 cursor-pointer shadow-sm border border-gray-200">
                     <summary class="flex justify-between items-center font-bold text-lg text-gray-800">
                         ¿Es posible una convivencia sana con las pantallas?
                         <span class="transition group-open:rotate-180">
-                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                            <svg fill="none" height="24" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
                         </span>
                     </summary>
                     <p class="text-gray-600 mt-4 leading-relaxed">
-                        Totalmente. Se recomienda establecer "zonas libres de pantallas" en casa (como el comedor o el dormitorio), establecer horarios de uso y fomentar actividades al aire libre.
+                        Totalmente. Se recomienda establecer "zonas libres de pantallas" en casa, fijar horarios de uso y fomentar el contacto presencial.
                     </p>
                 </details>
             </div>
         </div>
     </section>
 
-    <!-- Conclusión -->
-    <section id="conclusion" class="bg-blue-900 text-white py-24">
+    <!-- CIERRE -->
+    <section id="cierre" class="bg-blue-900 text-white py-24">
         <div class="container mx-auto px-6 text-center">
-            <h2 class="text-4xl font-bold mb-8 hidden-section text-yellow-400">
-                Conclusión
+            <span class="text-yellow-400 font-bold tracking-wider uppercase text-sm">Fase 3</span>
+            <h2 class="text-4xl font-bold mb-8 mt-2 hidden-section text-white">
+                Cierre y Reflexión Final
             </h2>
-            <p class="max-w-4xl mx-auto text-xl leading-relaxed hidden-section font-light">
-                La tecnología ha transformado profundamente la convivencia humana.
-                Aunque ofrece oportunidades sin precedentes para conectar, aprender y colaborar,
-                también plantea desafíos sociales y psicológicos que requieren un uso responsable, ético y equilibrado por parte de todos nosotros.
+            <p class="max-w-4xl mx-auto text-xl leading-relaxed hidden-section font-light text-gray-200">
+                A lo largo de este análisis hemos comprobado que la tecnología ha transformado irreversiblemente nuestra manera de convivir.
+                Si bien las cifras demuestran que poseemos herramientas invaluables para prosperar, la verdadera innovación no reside solo en los dispositivos, 
+                sino en <strong>nuestra capacidad humana para usarlos de manera consciente y equilibrada</strong>. El futuro de la convivencia 
+                dependerá de cómo integremos estas tecnologías sin perder nuestra esencia empática y social.
             </p>
         </div>
     </section>
@@ -248,7 +257,7 @@
             <p class="text-lg font-medium text-gray-300">© 2026 | Tecnología y Convivencia en Cifras</p>
             
             <div class="mt-6 pt-6 border-t border-gray-800 flex flex-col md:flex-row justify-center items-center gap-2">
-                <span class="text-gray-400">Diseñado y desarrollado por</span>
+                <span class="text-gray-400">Diseñado, estructurado y desarrollado por</span>
                 <span class="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-200">
                     Alejandro Conforme
                 </span>
@@ -272,7 +281,7 @@
 
         sections.forEach(section => sectionObserver.observe(section));
 
-        // Animación de contadores inteligente (Solo se activa al verlos)
+        // Animación de contadores inteligente
         const counters = document.querySelectorAll('.counter');
         
         const counterObserver = new IntersectionObserver(entries => {
@@ -280,15 +289,12 @@
                 if (entry.isIntersecting) {
                     const counter = entry.target;
                     
-                    // Prevenir que se ejecute múltiples veces
                     if(counter.classList.contains('counted')) return;
                     counter.classList.add('counted');
 
                     const updateCounter = () => {
                         const target = +counter.getAttribute('data-target');
                         const current = +counter.innerText;
-                        
-                        // Velocidad ajustable dividiendo por un número menor
                         const increment = target / 80;
 
                         if (current < target) {
